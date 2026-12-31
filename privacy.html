@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隱私權政策 / Privacy Policy - 檸檬詞庫 LemoLex</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --border: #E4E4E7;
+      --text: #18181B;
+      --muted: #52525B;
+      --accent-text: #854D0E;
+      --lemon: #FACC15;
+      --charcoal: #18181B;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #18181B;
+        --surface: #27272A;
+        --border: #3F3F46;
+        --text: #FAFAFA;
+        --muted: #A1A1AA;
+        --accent-text: #FACC15;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+    }
+    .badge {
+      display: inline-block;
+      background-color: var(--lemon);
+      color: var(--charcoal);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 1.7rem;
+      margin: 0 0 6px;
+      line-height: 1.3;
+    }
+    h2 {
+      font-size: 1.12rem;
+      margin: 24px 0 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    h2:first-of-type {
+      margin-top: 16px;
+      padding-top: 0;
+      border-top: none;
+    }
+    p, li {
+      color: var(--text);
+      margin: 8px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 12px;
+    }
+    .en {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent-text);
+      font-weight: 600;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background-color: rgba(128, 128, 128, 0.14);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    footer nav {
+      display: flex;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <img src="favicon.png" alt="LemoLex Logo">
+        <span>檸檬詞庫 LemoLex</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h1>隱私權政策</h1>
+      <p class="meta">最後更新日期：2026-12-28</p>
+      <p>檸檬詞庫 LemoLex（以下簡稱「本應用」）採用<strong>本機優先（Local-First）</strong>架構。我們不營運任何自建後端資料庫，也不植入廣告追蹤或第三方分析工具。</p>
+
+      <h2>1. 本機資料儲存</h2>
+      <p>您的字卡、筆記、實戰紀錄、每日打卡進度、學習偏好與語言設定皆直接儲存在您的裝置瀏覽器或應用程式本地空間中。</p>
+
+      <h2>2. 自備 AI 金鑰（BYOK）與第三方 API</h2>
+      <p>本應用不經手中轉您的查詢內容。所有 AI 查詢與練習請求皆由您的裝置直接傳送至您自行設定的 AI 服務商（例如 OpenRouter、Google Gemini、OpenAI、Anthropic、DeepSeek 或 xAI），相關資料處理請同時參閱各服務商之隱私權政策。API 金鑰預設僅保存於本機安全儲存空間。</p>
+
+      <h2>3. 選用功能：Google 雲端硬碟同步</h2>
+      <p>僅當您主動啟用 Google 雲端硬碟同步並完成授權時，本應用才會請求以下最小必要權限：</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.appdata</code>：僅存取本應用專用的隱藏設定空間（<code>appDataFolder</code>），<strong>無法</strong>讀取、修改或刪除您 Google 雲端硬碟中的其他個人檔案。</li>
+        <li><code>https://www.googleapis.com/auth/userinfo.email</code>：僅用於顯示已連接的 Google 電子郵件地址，並作為選用 AI 金鑰加密封裝的衍生識別參數。</li>
+      </ul>
+      <p>短期 OAuth 存取權杖（Access Token）僅暫存於瀏覽器當前分頁的 <code>sessionStorage</code> 以便重新整理後維持連線，關閉分頁即自動清除，且不會傳送至任何 LemoLex 伺服器。</p>
+
+      <h2>4. 選用功能：一併同步 AI 金鑰</h2>
+      <p>「一併同步 AI 金鑰」預設為<strong>關閉</strong>。若您主動開啟，本應用會在裝置端以綁定您 Google 電子郵件的衍生金鑰進行混淆與驗證封裝後，再寫入您個人 Google 雲端硬碟的隱藏應用空間；關閉開關後，雲端封裝檔會被清除，各裝置本機金鑰、供應商與模型設定仍維持各自獨立。</p>
+
+      <h2>5. Google API 使用者資料政策聲明</h2>
+      <p>LemoLex 對從 Google API 取得之資訊的使用與移轉，嚴格遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>，包含其中的「有限使用（Limited Use）」要求。我們不會將 Google 使用者資料出售、出租、用於廣告投放，或提供給任何非同步功能所需的第三方。</p>
+
+      <h2>6. 資料刪除與授權撤銷</h2>
+      <ul>
+        <li>清除本機資料：您可隨時在應用程式內的「設定 - 資料管理」清除字庫或備份資料。</li>
+        <li>中斷雲端同步：您可在「設定 - 資料管理」點擊「中斷連線」，以清除本機暫存的權杖與連線狀態。</li>
+        <li>撤銷 Google 授權：您可隨時前往 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 帳戶權限管理頁面</a> 移除 LemoLex 的存取權限，並清除隱藏應用資料。</li>
+      </ul>
+    </section>
+
+    <section class="card en">
+      <h1>Privacy Policy (English)</h1>
+      <p class="meta">Last updated: 2026-12-28</p>
+      <p>LemoLex is built with a <strong>local-first</strong> architecture. We do not operate backend user databases, advertising SDKs, or analytics trackers.</p>
+
+      <h2>1. Local Data Storage</h2>
+      <p>Your vocabulary cards, notes, practice logs, daily streaks, language selections, and learning preferences are stored directly on your device.</p>
+
+      <h2>2. Bring Your Own AI Key (BYOK)</h2>
+      <p>Requests are sent directly from your device to the AI provider you configure (such as OpenRouter, Google Gemini, OpenAI, Anthropic, DeepSeek, or xAI). Data submitted to those providers is governed by their respective privacy policies. API keys stay in local storage by default.</p>
+
+      <h2>3. Optional Google Drive Sync</h2>
+      <p>Only when you explicitly connect Google Drive does LemoLex request the following minimal scopes:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/drive.appdata</code>: Grants access strictly to LemoLex's hidden <code>appDataFolder</code>. LemoLex cannot read, modify, or delete your visible Drive files.</li>
+        <li><code>https://www.googleapis.com/auth/userinfo.email</code>: Used only to display the connected email address and scope the optional credentials vault.</li>
+      </ul>
+      <p>Short-lived OAuth access tokens are kept only in the active tab's <code>sessionStorage</code> so reloading preserves your session, and are automatically cleared when the tab closes or when you disconnect. Tokens are never sent to any LemoLex server.</p>
+
+      <h2>4. Optional AI Credentials Sync</h2>
+      <p>AI credentials sync is <strong>disabled by default</strong>. When opted in, credentials are sealed locally using an email-bound Encrypt-then-MAC vault before being stored in your own hidden Drive app data folder. Turning it off clears the remote vault while keeping each device's local keys, provider, and model settings independent.</p>
+
+      <h2>5. Google API Services User Data Policy</h2>
+      <p>LemoLex's use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. We never sell Google user data or use it for advertising.</p>
+
+      <h2>6. Data Deletion and Revocation</h2>
+      <p>You can clear local data or disconnect Google Drive anytime inside Settings &gt; Data Management, and revoke LemoLex's access anytime from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.</p>
+    </section>
+
+    <footer>
+      <span>檸檬詞庫 LemoLex</span>
+      <nav>
+        <a href="./terms.html">服務條款 / Terms</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
